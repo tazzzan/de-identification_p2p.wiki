@@ -5,4 +5,5 @@ Data sets de-identification software for use on multiple computers
 
 
 Class-Structure
-![](/home/ilja/Documents/uni/master/strathclyde/lectures/dissertation/diagrams/UML_class_overview.png)
+
+![](https://github.com/tazzzan/de-identification_p2p/blob/master/UML_class_overview.png)
